@@ -2,8 +2,8 @@
 
 ## Instructors
 
-Ram Parthasarathy - Product Manager, Adobe Target, Adobe
-Artur Ciocanu - Sr Computer Scientist, Adobe
+* Ram Parthasarathy - Product Manager, Adobe Target
+* Artur Ciocanu - Sr Computer Scientist, Adobe Target
 
 ## Introduction
 
