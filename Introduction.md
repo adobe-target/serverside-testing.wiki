@@ -1,4 +1,4 @@
-# Welcome to L4242 - Server-side testing and personalization: Experimentation unchained
+# L4242 - Server-side testing and personalization: Experimentation unchained
 
 ## Instructors
 
