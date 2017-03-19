@@ -22,17 +22,17 @@ After your select the 'serverside-testing', your brackets editor should look sim
 Click on the search icon on the top right corner of your screen. This will open spotlight search. Type 'terminal' in the search box and open the 'Terminal' application. 
 
 
-![serverside-open-terminal](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-open-terminal.png)
+![serverside-a1-spotlight](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-spotlight.png)
 
 
 Once you are inside the Terminal, Type `~/Downloads/serverside-testing-master` to go to the folder that you just downloaded. You can type `ls` to list the files and make sure you are inside the right folder. 
 
-![serverside-terminal-cd](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-terminal-cd.png)
+![serverside-a1-terminal-cd](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-terminal-cd.png)
 
 ### STEP 4 : Run the react application
 
 Type `npm run www` and press enter. You should now see 'Target Node Client React App is Running on Port 5000' as the response. 
 
-![serverside-terminal-cd](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
+![serverside-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
 
 If you are seeing any errors, please notify the instructor or a teaching assistant. 
