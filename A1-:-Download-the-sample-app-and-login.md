@@ -58,11 +58,11 @@ Click on the 'Target' card. You will now be taken to the Target user interface.
 
 You will be switching between five different windows during this lab. Here is a recommended approach but feel free to organize your windows based on what you find convenient.
 
-Window 1 : This wiki which contains your lab workbook. Keep this window always open on the left so that it is easy to refer and navigate.
-Window 2 : Adobe Marketing Cloud UI from Step 5. Have this open in a seperate window as we will be opening new tabs to other marketing cloud solutions.
-Window 3 : The react app that you just opened in your browser. Keep this open in a new tab in one of your existing windows or a new window.
-Window 4 : Brackets Editor
-Window 5 : Terminal 
+* Window 1 : This wiki which contains your lab workbook. Keep this window always open on the left so that it is easy to refer and navigate.
+* Window 2 : Adobe Marketing Cloud UI from Step 5. Have this open in a seperate window as we will be opening new tabs to other marketing cloud solutions.
+* Window 3 : The react app that you just opened in your browser. Keep this open in a new tab in one of your existing windows or a new window.
+* Window 4 : Brackets Editor
+* Window 5 : Terminal 
 
 Spend a minute or two on getting your windows organized and this will be very helpful for the rest of the lab. 
 
