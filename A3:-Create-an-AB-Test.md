@@ -39,3 +39,8 @@ Make sure you know your unique user number. Your unique user number is on the pa
 3d. Rename your activity. Prefix your activity with your user number followed by L4242. (Eg: K7-L4242 AB Test).
 
 
+****
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
+****
+
+![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activity.png)
