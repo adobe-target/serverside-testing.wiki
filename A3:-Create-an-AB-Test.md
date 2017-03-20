@@ -2,7 +2,7 @@
 |---|---|
 |**Time**|**15 mins**|
 
-We are going to create a test where we will show 3 different banners on the homepage. 
+We are going to create a A/B test where we will show 3 different banners on the homepage.  
 
 ![serverside-a3-story](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-story.png)
 
