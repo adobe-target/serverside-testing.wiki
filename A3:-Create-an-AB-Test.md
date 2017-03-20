@@ -65,6 +65,18 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ![serverside-a3-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-target-review.png) 
 
+3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'Westeros' as your report suite. Under 'Goal Metric', select 'Use an Analytics metric' and then select 'Average time on site' from the dropdown
 
+![serverside-a3-reporting](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-reporting.png) 
 
+3k. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
 
+![serverside-a3-activate](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-activate.png) 
+
+### Step 4 : Verify your AB Test
+
+4a. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+
+4b. You should now be seeing one of the three experiences. 
+
+![serverside-img-experience-b](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-img-experience-b.png) 
