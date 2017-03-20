@@ -42,7 +42,7 @@ If you are seeing any errors, please notify the instructor or a teaching assista
 
 Open http://localhost:5000/ in a new tab and you should see the React App running in your browser
 
-**<< Add screenshot>>**
+![serverside-a1-first-launch](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-first-launch.png)
 
 ### STEP 5 : Login to Adobe Target
 
