@@ -59,7 +59,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 'L4242-AB-Experience-B' and 'L4242-AB-Experience-C' experiences. After you complete this step, your screen should look like this
 
-![serverside-a3-create-review-setup](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-create-review-setup.png) 
+![serverside-a3-create-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-create-review.png) 
 
 3i. Click 'Next' and review your test setup. 
 
