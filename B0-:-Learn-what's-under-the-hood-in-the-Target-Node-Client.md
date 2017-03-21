@@ -10,6 +10,17 @@ The current Target Node Client library exposes just a single function that is us
 | host  | No | tt.omtrdc.net | Target Edge Host |
 | secure  | No | true | Use HTTPS or HTTP |
 
+Here is an example how you might use the configuration to instantiate the Target Client:
+```
+const createTargetNodeClient = require("@adobe/target-node-client");
+const targetNodeClient = createTargetNodeClient({
+  client: "acmecompany",
+  host: "acmecompany.tt.omtrdc.net",
+  secure: false,
+  timeout: 10000
+});
+```
+
 ## Executing requests
 After figuring out the necessary configurations we can instantiate the client. Once client instance is created we can start firing requests against Adobe Target servers. To do that we have to invoke the ```execute()``` method passing a ```data``` payload object and optionally ```request``` and ```response```.
 
@@ -20,6 +31,8 @@ When executing requests against Adobe Target servers there are two modes of oper
 By user tracking we are referring to the possibility of sending cookies to user's browser, such that on subsequent requests from the same browser Adobe Target will be able to identify and use the same user profile. In order for this to work we will have to pass to ```execute()``` method the ```request``` and ```response``` parameters. These parameters are NodeJS HTTP request and response objects, that are used to read and write cookies, which allow us to track the user.
 
 In case default user tracking is not enough, then we can pass to ```execute()``` method just the ```data``` parameter, omitting the optional ones.
+
+Here are a few examples, how you might use the instantiated Target Node Client
 
 node.js SDK
 - common functions
