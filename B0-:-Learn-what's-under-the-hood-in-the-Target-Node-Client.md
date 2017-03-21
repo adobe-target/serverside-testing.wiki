@@ -12,7 +12,7 @@ The current Target Node Client library exposes just a single function that is us
 | debug  | No | false | If used outputs debug info about Adobe Target requests and responses |
 
 Here is an example how you might use the configuration to instantiate the Target Client:
-```
+```javascript
 const createTargetNodeClient = require("@adobe/target-node-client");
 const targetNodeClient = createTargetNodeClient({
   client: "acmecompany",
@@ -36,7 +36,7 @@ In case default cookie based user tracking is not enough, like for example when 
 
 Here are a few examples, how you might use the instantiated Target Node Client:
 - With user tracking
-```
+```javascript
 targetNodeClient.execute(data, req, res)
     .then(response => {
       console.log('response', response);
@@ -52,7 +52,7 @@ targetNodeClient.execute(data, req, res)
     });
 ```
 - Without user tracking
-```
+```javascript
 targetNodeClient.execute(data)
     .then(response => {
       console.log('response', response);
