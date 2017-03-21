@@ -32,15 +32,46 @@ When executing requests against Adobe Target servers there are two modes of oper
 
 By user tracking we are referring to the possibility of sending cookies to user's browser, such that on subsequent requests from the same browser Adobe Target will be able to identify and use the same user profile. In order for this to work we will have to pass to ```execute()``` method the ```request``` and ```response``` parameters. These parameters are NodeJS HTTP request and response objects, that are used to read and write cookies, which allow us to track the user.
 
-In case default user tracking is not enough, then we can pass to ```execute()``` method just the ```data``` parameter, omitting the optional ones.
+In case default cookie based user tracking is not enough, like for example when your NodeJS application uses other session storage mechanism, then we can pass to ```execute()``` method just the ```data``` parameter, omitting the optional ones.
 
-Here are a few examples, how you might use the instantiated Target Node Client
+Here are a few examples, how you might use the instantiated Target Node Client:
+- With user tracking
+```
+targetNodeClient.execute(data, req, res)
+    .then(response => {
+      console.log('response', response);
+
+      return {
+        content: response.content
+      };
+    })
+    .catch(error => {
+      console.log('error', error);
+
+      return null;
+    });
+```
+- Without user tracking
+```
+targetNodeClient.execute(data)
+    .then(response => {
+      console.log('response', response);
+
+      return {
+        content: response.content
+      };
+    })
+    .catch(error => {
+      console.log('error', error);
+
+      return null;
+    });
+```
 
 node.js SDK
 - common functions
 - how it works
 - config
-
 - Visitor ID
 - Audience Manager
 - A4T hits
