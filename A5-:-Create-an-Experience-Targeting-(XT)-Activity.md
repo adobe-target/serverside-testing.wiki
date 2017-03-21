@@ -59,8 +59,26 @@ Australia Experience
 
 ![serverside-a5-change-image](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-change-image.png)
 
-3d. 
+3d. Select the offer with the title 'L4242-XT-USA.png'
+
+![serverside-a5-select-image](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-image.png)
+
+3e. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your UK, France and Australia audiences and image offers. After you complete this step, your screen should look like this
+
+![serverside-a5-create-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-create-review.png)
+
+3f. Click on 'Next' and you will be taken to the 'Target' step of the workflow. Your screen should look like this.
+
+![serverside-a5-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-target-review.png)
 
 ### Step 4 : Create your XT Activity in the Target UI - Set up your goal
+
+4a. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'westeros' as your report suite and Bounce rate as the success metric.
+
+![serverside-a5-reporting](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-reporting.png)
+
+4b. Click on 'Next', wait a few seconds for the activity to sync. Then click 'Activate'
+
+![serverside-a5-activate](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-activate.png)
 
 
