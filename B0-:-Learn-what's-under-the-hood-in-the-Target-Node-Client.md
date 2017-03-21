@@ -74,6 +74,7 @@ The Target React Sample App has the Marketing Cloud ID Service integration inclu
 The Visitor API server module is responsible for:
 - Adobe Analytics to Adobe Target integration
 - Adobe Audience Manager to Adobe Target integration
+
 NOTE: In the server side scenario, segments from Adobe Audience Manager can be used ONLY after the first hit for a completely new visitor.
 
 
