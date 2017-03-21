@@ -65,7 +65,7 @@ Australia Experience
 
 3e. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your UK, France and Australia audiences and image offers. After you complete this step, your screen should look like this
 
-![serverside-a5-create-review-step](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-create-review-step.png)
+![serverside-a5-review-create](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-review-create.png)
 
 3f. Click on 'Next' and you will be taken to the 'Target' step of the workflow. Your screen should look like this.
 
