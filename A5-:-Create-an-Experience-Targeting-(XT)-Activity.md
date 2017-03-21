@@ -81,4 +81,17 @@ Australia Experience
 
 ![serverside-a5-activate](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-activate.png)
 
+### Step 4 : Restart and the node app and verify your AB Test
+
+4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. Your terminal should look like this once you terminate. Look for ^C
+
+![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a5-terminate-app.png)
+
+4b. Run the app 
+
+![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
+
+4b. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+
+4c. You should now be seeing one of the four experiences. The app randomly sets your country!
 
