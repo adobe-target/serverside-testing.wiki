@@ -42,7 +42,7 @@ Australia Experience
 
 2e. Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright.
 
-![serverside-a5-select-location](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-location.png)
+![serverside-a5-select-location](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-locaton.png)
 
 
 ### Step 3 : Create your XT Activity in the Target UI - Add your audience and content
