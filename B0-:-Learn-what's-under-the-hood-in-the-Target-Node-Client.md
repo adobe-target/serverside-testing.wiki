@@ -68,7 +68,16 @@ targetNodeClient.execute(data)
     });
 ```
 
-## Marketing Cloud Visitor ID integration
+## Marketing Cloud ID Service integration
+The Target React Sample App has the Marketing Cloud ID Service integration included out of the box. In order to use Marketing Cloud ID Service in the NodeJS application, we have to include Visitor API server module, that can be found [here](https://www.npmjs.com/package/@adobe-mcid/visitor-js-server).
+
+The Visitor API server module is responsible for:
+- Adobe Analytics to Adobe Target integration
+- Adobe Audience Manager to Adobe Target integration
+NOTE: In the server side scenario, segments from Adobe Audience Manager can be used ONLY after the first hit for a completely new visitor.
+
+
+
 node.js SDK
 - common functions
 - how it works
