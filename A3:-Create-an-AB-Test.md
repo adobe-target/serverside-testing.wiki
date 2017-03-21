@@ -59,7 +59,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 'L4242-AB-Experience-B' and 'L4242-AB-Experience-C' experiences. After you complete this step, your screen should look like this
 
-![serverside-a3-create-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-create-review.png) 
+![serverside-a3-create-review-setup](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-create-review-setup.png) 
 
 3i. Click 'Next' and review your test setup. 
 
@@ -73,10 +73,14 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ![serverside-a3-activate-test](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-activate-test.png) 
 
-### Step 4 : Verify your AB Test
+### Step 4 : Restart and the node app and verify your AB Test
 
-4a. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. 
 
-4b. You should now be seeing one of the three experiences. 
+4b. Run the app 
+![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
+4b. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+
+4c. You should now be seeing one of the three experiences. 
 
 ![serverside-img-experience-b](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-img-experience-b.png) 
