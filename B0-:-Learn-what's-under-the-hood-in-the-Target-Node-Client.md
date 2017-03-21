@@ -68,6 +68,7 @@ targetNodeClient.execute(data)
     });
 ```
 
+## Marketing Cloud Visitor ID integration
 node.js SDK
 - common functions
 - how it works
