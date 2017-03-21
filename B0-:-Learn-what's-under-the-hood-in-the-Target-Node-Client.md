@@ -9,6 +9,7 @@ The current Target Node Client library exposes just a single function that is us
 | timeout | No  | 3000 | Request timeout in ms|
 | host  | No | tt.omtrdc.net | Target Edge Host |
 | secure  | No | true | Use HTTPS or HTTP |
+| debug  | No | false | If used outputs debug info about Adobe Target requests and responses |
 
 Here is an example how you might use the configuration to instantiate the Target Client:
 ```
@@ -17,7 +18,8 @@ const targetNodeClient = createTargetNodeClient({
   client: "acmecompany",
   host: "acmecompany.tt.omtrdc.net",
   secure: false,
-  timeout: 10000
+  timeout: 10000,
+  debug: true
 });
 ```
 
