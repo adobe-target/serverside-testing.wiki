@@ -36,12 +36,30 @@ Australia Experience
 
 ![serverside-a5-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-form.png)
 
+2d. Rename your activity. Prefix your activity with your user number followed by L4242. (Eg: K7-L4242 XT). 
+
+![serverside-a5-rename-activity](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-rename-activity.png)
+
+2e. Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright.
+
+![serverside-a5-select-location](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-location.png)
 
 
+### Step 3 : Create your XT Activity in the Target UI - Add your audience and content
 
+3a.  Click on the three small dots and select 'Change Audience'. This will open the Audience library
 
-### Step 3 : Create your XT Activity in the Target UI - Add your audience
+![serverside-a5-change-audience](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-change-audience.png)
 
+3b.  In the audience library, type 'usa' in the search box. Select the 'L4242-XT-USA' audience and click 'Save'.
+
+![serverside-a5-select-audience](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-audience.png)
+
+3c. Click the small arrow after 'Default Content' and select 'Change Image Offer'. This will open the Offer Library.
+
+![serverside-a5-change-image](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-change-image.png)
+
+3d. 
 
 ### Step 4 : Create your XT Activity in the Target UI - Set up your goal
 
