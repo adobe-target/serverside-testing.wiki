@@ -20,8 +20,6 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ![serverside-a3-rename-user](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-rename-user.png)
 
-### hero.jsx file??
-
 2c. Hit Cmd + S to save the file.
 
 ### Step 3 : Create your A/B test in the Target UI
