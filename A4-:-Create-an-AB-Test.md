@@ -75,7 +75,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ### Step 4 : Restart and the node app and verify your AB Test
 
-4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. 
+4a. Open your terminal and press `Control + C`. The control key is on the bottom left right corner. This will terminate your current app. 
 
 4b. Run the app 
 ![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
