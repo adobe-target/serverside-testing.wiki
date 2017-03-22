@@ -50,7 +50,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 4b. Click on 'Next', wait a few seconds for the activity to sync. Then click 'Activate'
 
-### Step 4 : Restart and the node app and verify your XT activity
+### Step 4 : Restartthe node app and verify your XT activity
 
 4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. Your terminal should look like this once you terminate. Look for ^C
 
