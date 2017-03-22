@@ -83,7 +83,7 @@ Australia Experience
 
 ### Step 4 : Restart and the node app and verify your AB Test
 
-4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. Your terminal should look like this once you terminate. Look for ^C
+4a. Open your terminal and press `Control + C`. The control key is on the bottom left right corner. This will terminate your current app. Your terminal should look like this once you terminate. Look for ^C
 
 ![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a5-terminate-app.png)
 
