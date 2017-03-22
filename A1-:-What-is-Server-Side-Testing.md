@@ -19,7 +19,7 @@ Server Side Testing is a functionality within Target Standard and Premium that a
 
 * **Full Control** - Control over when to call and how to process the response from Adobe Target without needing to include 3rd party JS. 
 
-* **Security** - Compliant at companies which restrict use of JS or SDK
+* **Security** - Compliant at enterprises which restrict the use of JS or SDK
 
 ### Step 3 : Client Side vs Server Side Testing
 
