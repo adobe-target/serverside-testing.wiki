@@ -42,7 +42,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 3k. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
 
-### Step 4 : Restart and the node app and verify your AB Test
+### Step 4 : Restart the node app and verify your AB Test
 
 4a. Open your terminal and press `Control + C`. The control key is on the bottom left right next to the fn key. This will terminate your current app. 
 
