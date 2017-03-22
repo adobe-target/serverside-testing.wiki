@@ -40,7 +40,7 @@ Australia Experience
 
 ![serverside-a5-rename-activity](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-rename-activity.png)
 
-2e. Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright.
+2e. Select or type your location (eg: k7-serverside-xt) in the box. If your location isn't showing up in the dropdown, that is alright.
 
 ![serverside-a5-select-location](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-select-locaton.png)
 
@@ -91,7 +91,7 @@ Australia Experience
 
 ![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
 
-4b. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+4b. Go to http://localhost:5000/xt in your browser or refresh the page if you already have it open. 
 
 4c. You should now be seeing one of the four experiences. The app randomly sets your country!
 
