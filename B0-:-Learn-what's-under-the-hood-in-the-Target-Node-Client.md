@@ -80,6 +80,6 @@ The Visitor API server module is responsible for:
 ## Adobe Analytics integration
 The Target React Sample App has the Adobe Analytics integration included out of the box. In this particular application we have a hybrid approach, since Adobe Target requests are fired from server side while Adobe Analytics hits are fired from client side.
 
-In order to verify that Adobe Analytics hits are fired, you could open Chrome Developer Tools -> Network tab and search for Adobe Analytics requests. You should see something like this:
+In order to verify that Adobe Analytics hits are fired, you could open *Chrome Developer Tools -> Network tab* and search for Adobe Analytics requests. You should see something like this:
 
 ![serverside-b0-analytics-hits](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-b0-analytics-hits.png)
