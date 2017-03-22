@@ -25,5 +25,5 @@ Server Side Testing is a functionality within Target Standard and Premium that a
 
 Here are some common differences between server side and client side testing. 
 
-![serverside-a0-diff](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a0-diff.png)
+![serverside-a0-client-vs-server](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a0-client-vs-server.png)
 
