@@ -1,5 +1,5 @@
 ## Target Node Client
-Target Node Client is a very simple NodeJS library that eases the usage of Adobe Target Server to Server API in a NodeJS application. The library can be found [here](https://www.npmjs.com/package/@adobe/target-node-client). The library is not production ready yet, but it should be good enough for our server side testing use cases.
+Target Node Client is a very simple NodeJS library that eases the usage of Adobe Target Server to Server API in a NodeJS application. The library can be found [here](https://www.npmjs.com/package/@adobe/target-node-client). The library is in beta isn't recommended for use in production applications. If you are interested in using it in a production app, please reach out to your account team. 
 
 The current Target Node Client library exposes just a single function that is used to instantiate the client. The function takes an ```options``` JavaScript object that provides the necessary configurations. Here are the available configurations:
 
