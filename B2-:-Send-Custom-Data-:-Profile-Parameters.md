@@ -1,3 +1,7 @@
+|Level| Intermediate |
+|---| --- |
+|**Time**|**10 mins**|
+
 We are going to create an XT activity where we will have two different experiences, depending on profile parameter. The profile parameter will represent a transformer type (autobot or decepticon).  
 
 ### Step 1 : Your unique user number
