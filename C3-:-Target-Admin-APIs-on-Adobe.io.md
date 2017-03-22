@@ -1,1 +1,3 @@
-Welcome to the serverside-testing wiki!
+|Level| Advanced |
+|---| --- |
+|**Time**|**10 mins**|
