@@ -1,3 +1,7 @@
+|Level| Intermediate |
+|---| --- |
+|**Time**|**10 mins**|
+
 We are going to create a A/B test where we will show 3 different messages on the homepage, depending on cart value. Cart value will be sent to Adobe Target as an mbox parameter.  
 
 ### Step 1 : Your unique user number
