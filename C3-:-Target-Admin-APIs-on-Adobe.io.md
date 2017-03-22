@@ -2,9 +2,6 @@
 |---| --- |
 |**Time**|**10 mins**|
 
-|Level| Advanced |
-|---| --- |
-|**Time**|**10 mins**|
 
 
 ### Step 1 : Adobe I/O
