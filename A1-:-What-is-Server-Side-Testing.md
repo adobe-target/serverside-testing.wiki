@@ -13,7 +13,7 @@ Server Side Testing is a functionality within Target Standard and Premium that a
 
 * **Faster performance** - Server to server communication without browser overhead
 
-* **Server-side rendered JS applications** - Support Isomorphic JS applications rendered on the server
+* **Server-side rendered JS applications** - Optimization and personalizing isomorphic JS applications rendered on the server
 
 * **Non JavaScript interfaces** - Testing back-end services, game consoles, kiosks etc.
 
