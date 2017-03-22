@@ -1,6 +1,6 @@
 |Level| Beginner |
 |---| --- |
-|**Time**|**10 mins**|
+|**Time**|**5 mins**|
 
 ### Step 1 : What is Server Side Testing
 
