@@ -63,9 +63,13 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ![serverside-a3-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-target-review.png) 
 
-3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'Westeros' as your report suite. Under 'Goal Metric', select 'Use an Analytics metric' and then select 'Average time on site' from the dropdown
+3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
 
-![serverside-a3-report-settings](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-report-settings.png) 
+Select Viewed an mbox > conversion > order-complete
+
+![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
+
+In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. While we won't be doing that in this lab, we will review the set up process and the results in Analytics in one of the subsequent exercises. 
 
 3k. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
 
