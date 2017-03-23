@@ -73,15 +73,17 @@ Australia Experience
 
 ### Step 4 : Create your XT Activity in the Target UI - Set up your goal
 
-4a. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'westeros' as your report suite and Bounce rate as the success metric.
+4a. Click 'Next' to go to the Goal & Settings screen.  Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
 
-![serverside-a5-reporting](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-reporting.png)
+Select Viewed an mbox > conversion > order-complete
+
+![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
 
 4b. Click on 'Next', wait a few seconds for the activity to sync. Then click 'Activate'
 
 ![serverside-a5-activate](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-activate.png)
 
-### Step 4 : Restart and the node app and verify your AB Test
+### Step 4 : Restart the node app and verify your AB Test
 
 4a. Open your terminal and press `Control + C`. The control key is on the bottom left right corner. This will terminate your current app. Your terminal should look like this once you terminate. Look for ^C
 
