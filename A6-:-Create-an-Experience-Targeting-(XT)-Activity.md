@@ -18,7 +18,7 @@ Australia Experience
 
 ![serverside-a5-file-nav](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-file-nav.png)
 
-1b. In the xb.js file, `a1-serverside-xt` is the name of the target location. Replace a1 with your unique user number.
+1b. In the xt.js file, `a1-serverside-xt` is the name of the target location. Replace a1 with your unique user number.
 
 ![serverside-a5-rename-user](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a5-rename-user.png)
 
