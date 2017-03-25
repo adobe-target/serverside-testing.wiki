@@ -28,7 +28,7 @@ Click on the search icon on the top right corner of your screen. This will open 
 ![serverside-a1-spotlight](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-spotlight.png)
 
 
-Once you are inside the Terminal, Type `~/Downloads/serverside-testing-master` to go to the folder that you just downloaded. You can type `ls` to list the files and make sure you are inside the right folder. 
+Once you are inside the Terminal, Type `cd ~/Downloads/serverside-testing-master` to go to the folder that you just downloaded. You can type `ls` to list the files and make sure you are inside the right folder. 
 
 ![serverside-a1-terminal-cd](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-terminal-cd.png)
 
