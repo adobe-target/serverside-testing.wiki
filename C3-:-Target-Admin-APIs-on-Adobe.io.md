@@ -10,7 +10,7 @@ Adobe.io is Adobe's API gateway and Target is available as an integration servic
 
 ### Step 2 : Import the Postman Collection
 
-https://www.getpostman.com/collections/d1ed6496426c80f1940e
+https://www.getpostman.com/collections/5cc9c7abc6c534b0cfce
 
 Clicking on this link should automatically open Postman. If it didn't, manually open the Postman Chrome app and import this collection 
 
