@@ -17,13 +17,7 @@ Clicking on this link should automatically open Postman. If it didn't, manually 
 ### Step 3 : Add global variables for postman
 
 Each call requires an access_token and an api key. Add these as globals so you don't have to add it to every call. 
-The calls already have the tokens in the right place. All you have to do is add the globals
-
-Click on the "eye" icon on the top right 
-
-- Type access_token_l4242 and paste the response you got from the first call
-- Type api_key_l4242 and paste 77128b9bb9e447ea832c52d012691d31
-
+These tokens should be configured in your adobe.io console. 
 
 ### Step 3 : Fire the calls!
 
