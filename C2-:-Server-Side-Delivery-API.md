@@ -5,7 +5,7 @@
 
 ### Step 1 : Import the Postman Collection
 
-https://www.getpostman.com/collections/694880661e30ec7ff421
+https://www.getpostman.com/collections/94cb2f003ae62aef8136
 
 Clicking on this link should automatically open Postman. If it didn't, manually open the Postman Chrome app and import this collection 
 
