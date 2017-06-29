@@ -2,6 +2,10 @@
 |---| --- |
 |**Time**|**5 mins**|
 
+## IMPORTANT
+
+**The node client used in this demo application is a proof of concept and shouldn't be used in your production applications. If you are interested in using Target in a node.js rendered application, please reach out to parthasa@adobe.com or your customer success manager.**
+
 ## Target Node Client
 Target Node Client is a very simple NodeJS library that eases the usage of Adobe Target Server to Server API in a NodeJS application. The library can be found [here](https://www.npmjs.com/package/@adobe/target-node-client). The library is in beta and is not recommended for use in production applications. If you are interested in using it in a production app, please reach out to your account team. 
 
