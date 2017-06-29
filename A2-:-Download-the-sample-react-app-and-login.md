@@ -2,6 +2,10 @@
 |---| --- |
 |**Time**|**10 mins**|
 
+IMPORTANT
+
+The node client used in this demo application is a proof of concept and shouldn't be used in your production applications. If you are interested in using Target in a node.js rendered application, please reach out to parthasa@adobe.com or your customer success manager.
+
 ### STEP 1:  Download the app
 Open the URL https://github.com/adobe-target/serverside-testing (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’. Once the file gets downloaded, double click on it to extract the sample app. You just downloaded a sample react.js application that runs on node. 
 
