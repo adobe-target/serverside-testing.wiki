@@ -103,14 +103,15 @@ Select Viewed an mbox > conversion > order-complete
 
 For example you can set your country to france by making this change on line 19
 
-`module.exports = (req, res) => {`
-  `const payload = {`
-    `mbox: "a1-serverside-xt",`
-    `profileParameters: {`
-      `country: 'france'`
-    `}`
-  `};`
-
+`
+module.exports = (req, res) => {
+  const payload = {
+    mbox: "a1-serverside-xt",
+    profileParameters: {
+      country:'france'
+    }
+  };
+`
 5b. Hit Ctrl + C and restart the app. You should now be seeing the france experience. Try this for the other countries. 
 
 
