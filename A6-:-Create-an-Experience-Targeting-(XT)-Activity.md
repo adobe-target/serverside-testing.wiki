@@ -97,3 +97,20 @@ Select Viewed an mbox > conversion > order-complete
 
 4c. You should now be seeing one of the four experiences. The app randomly sets your country!
 
+### Step 5 : Advanced - Set your country in the app
+
+5a. Go to xt.js route and on line 19, change 'chooseCountry()' to a country that you didn't receive. The options are 'usa', 'uk', 'france' and 'australia'. 
+
+For example you can set your country to france by making this change on line 19
+
+`module.exports = (req, res) => {`
+  `const payload = {`
+    `mbox: "a1-serverside-xt",`
+    `profileParameters: {`
+      `country: 'france'`
+    `}`
+  `};`
+
+5b. Hit Ctrl + C and restart the app. You should now be seeing the france experience. Try this for the other countries. 
+
+
